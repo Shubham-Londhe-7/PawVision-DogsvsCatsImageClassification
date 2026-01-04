@@ -129,7 +129,6 @@ This project is suitable for:
 ## 👨‍💻 Author
 
 Shubham Londhe  
-Date: 10/11/2025
 
 ---
 
